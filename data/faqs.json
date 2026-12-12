@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "category": "General",
+    "question": "What is TechSphere AI?",
+    "answer": "TechSphere AI is an online learning and developer platform offering hands-on courses, AI sandboxes, and virtual internships.",
+    "keywords": "about platform overview techsphere"
+  },
+  {
+    "id": 2,
+    "category": "Account",
+    "question": "How do I create an account or sign up?",
+    "answer": "Click the 'Sign Up' button on the homepage, enter your email address, verify your inbox, and complete your profile.",
+    "keywords": "register signup login account create"
+  },
+  {
+    "id": 3,
+    "category": "Account",
+    "question": "I forgot my password. How can I reset it?",
+    "answer": "Go to the login page, click 'Forgot Password', enter your registered email, and follow the reset link sent to your inbox.",
+    "keywords": "password reset recover locked account"
+  },
+  {
+    "id": 4,
+    "category": "Pricing",
+    "question": "Is there a free plan available?",
+    "answer": "Yes, our Starter plan is completely free and includes access to community forums, beginner tutorials, and 5 sandbox projects.",
+    "keywords": "free pricing cost plan subscription"
+  },
+  {
+    "id": 5,
+    "category": "Pricing",
+    "question": "How can I cancel my subscription?",
+    "answer": "You can cancel anytime from Account Settings > Billing > Manage Plan. Your access remains active until the end of the billing cycle.",
+    "keywords": "cancel subscription billing refund"
+  },
+  {
+    "id": 6,
+    "category": "Courses",
+    "question": "Do I receive a certificate after completing a course or internship?",
+    "answer": "Yes! Upon completing all required projects and passing the assessment, you receive a QR-verified digital completion certificate.",
+    "keywords": "certificate completion credential verified"
+  },
+  {
+    "id": 7,
+    "category": "Courses",
+    "question": "What programming languages are covered in the AI track?",
+    "answer": "The AI track primarily uses Python along with libraries such as NumPy, Pandas, Scikit-learn, NLTK, PyTorch, and OpenCV.",
+    "keywords": "python libraries ai track curriculum languages"
+  },
+  {
+    "id": 8,
+    "category": "Courses",
+    "question": "Are the classes live or self-paced?",
+    "answer": "All core modules are self-paced with recorded lectures, while weekly mentor Q&A sessions are hosted live.",
+    "keywords": "live recorded self-paced schedule timing"
+  },
+  {
+    "id": 9,
+    "category": "Projects",
+    "question": "How do I submit my completed project?",
+    "answer": "Push your source code to a public GitHub repository and submit the repository link through the official Submission Form.",
+    "keywords": "submit github repository project upload"
+  },
+  {
+    "id": 10,
+    "category": "Projects",
+    "question": "Can I work on projects using a Mac or Windows laptop?",
+    "answer": "Yes, all projects run smoothly on macOS, Windows, and Linux using Python 3.9+.",
+    "keywords": "mac windows linux system requirements compatibility"
+  },
+  {
+    "id": 11,
+    "category": "Support",
+    "question": "How do I contact technical support?",
+    "answer": "You can reach our support team 24/7 via support@techsphere.example or through the Help Center ticket form.",
+    "keywords": "help contact support email ticket"
+  },
+  {
+    "id": 12,
+    "category": "Support",
+    "question": "What are the prerequisites for the Machine Learning module?",
+    "answer": "Basic Python programming, high-school linear algebra, and foundational probability are recommended before starting.",
+    "keywords": "prerequisites requirements beginner math python"
+  }
+]
